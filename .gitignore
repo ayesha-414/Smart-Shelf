@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# data and generated artefacts (re-create with the scripts)
+data/raw/*
+data/samples/*
+data/processed/*
+models/*.joblib
+outputs/*
+!data/raw/.gitkeep
+!data/samples/.gitkeep
+!data/processed/.gitkeep
+!outputs/.gitkeep
