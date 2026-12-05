@@ -142,6 +142,6 @@ git init
 git add .
 git commit -m "SmartShelf initial commit"
 git branch -M main
-git remote add origin https://github.com/<your-username>/SmartShelf.git
+git remote add origin https://github.com/ayesha-414/Smart-Shelf.git
 git push -u origin main
 ```
