@@ -10,12 +10,14 @@ everything in a 7-page Streamlit dashboard.
 
 ## What it does
 
-| Module | Method | Syllabus |
-|---|---|---|
-| Demand forecasting | Naive, seasonal naive, moving average (baselines); exponential smoothing, Holt-Winters, ARIMA(1,1,1) - chosen by **validation MAE** | CO4 |
-| Stockout prediction | Logistic Regression -> probability, threshold tuned for recall (F2), Low/Medium/High risk | CO3 |
-| Restocking priority | Decision Tree (3 classes) vs rule-based baseline, plus transparent scoring engine | CO5 |
-| Dashboard | Overview, Product Analysis, Demand Forecasting, Stockout Risk, Intelligent Restocking, Model Performance, Data Explorer | - |
+## What it does
+
+| Module | Method |
+|---|---|
+| Demand forecasting | Naive, Seasonal Naive, Moving Average (baselines); Exponential Smoothing, Holt-Winters, ARIMA(1,1,1) – selected using **validation MAE** |
+| Stockout prediction | Logistic Regression to predict stockout probability, with threshold tuning for recall (F2), and Low/Medium/High risk classification |
+| Restocking priority | Decision Tree (3 classes) compared with a rule-based baseline, supported by a transparent scoring engine |
+| Dashboard | 7 interactive pages: Overview, Product Analysis, Demand Forecasting, Stockout Risk, Intelligent Restocking, Model Performance, and Data Explorer |
 
 **Prediction target (from real labels, nothing invented):** *will this store-product have at least one out-of-stock hour
 (06:00-22:00, `stock_hour6_22_cnt > 0`) tomorrow?* Features use only information up to today. Splits are chronological
